@@ -1,0 +1,32 @@
+# Maven
+backend/target/
+backend/*.jar
+backend/*.war
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+!.vscode/settings.json
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads
+uploads/*
+!uploads/.gitkeep
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Claude Code (local config)
+.claude/
